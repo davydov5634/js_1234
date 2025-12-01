@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Пример смены цвета</title>
+    <style>
+      div {
+        width: 100px;
+        height: 100px;
+        background-color: #ccc;
+        margin: 10px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <script>
+      // Получаем массив всех элементов div
+      const elements = document.querySelectorAll("div");
+
+      // Используем метод forEach для перебора массива
+      elements.forEach(function (element) {
+        element.addEventListener("click", function () {
+          this.style.backgroundColor = "blue"; // Меняем фон элемента на синий
+        });
+      });
+    </script>
+  </body>
+</html>
